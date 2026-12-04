@@ -86,5 +86,4 @@ async def main():
     print("Бот запущен и работает!")
     await dp.start_polling(bot)
 
-if name == "main":
-    asyncio.run(main())
+asyncio.run(main())
