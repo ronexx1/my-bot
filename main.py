@@ -1,5 +1,6 @@
 import asyncio
 import logging
+import os
 from aiogram import Bot, Dispatcher, types, F
 from aiogram.filters import Command
 from aiogram.utils.keyboard import InlineKeyboardBuilder
@@ -85,5 +86,5 @@ async def main():
     print("Бот запущен и работает!")
     await dp.start_polling(bot)
 
-if name == "main":
+asyncio.run(main())
     asyncio.run(main())
